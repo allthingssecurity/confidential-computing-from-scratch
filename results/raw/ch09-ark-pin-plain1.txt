@@ -1,0 +1,8 @@
+$ awk '/BEGIN/{n++} n==2' certs/milan-cert-chain.pem > ark.pem
+$ openssl x509 -in ark.pem -noout -subject -issuer -dates
+subject=OU = Engineering, C = US, L = Santa Clara, ST = CA, O = Advanced Micro Devices, CN = ARK-Milan
+issuer=OU = Engineering, C = US, L = Santa Clara, ST = CA, O = Advanced Micro Devices, CN = ARK-Milan
+notBefore=Oct 22 17:23:05 2020 GMT
+notAfter=Oct 22 17:23:05 2045 GMT
+$ openssl x509 -in ark.pem -noout -pubkey | openssl pkey -pubin -outform der | sha256sum
+9f056bee44377e29308cb5ffa895bdfb62d18881fa6bed8d6f075b0204089cb9  -

@@ -1,0 +1,16 @@
+== plain1
+bounce buffer: 32768 slots of 2 KiB, 0 in use before
+seq-read: 120.8 MiB/s, 120 IOPS, CPU 1%
+    bounce buffer slots in use during the run, peak: 0
+rand-read: 0.6 MiB/s, 159 IOPS, CPU 0%
+    bounce buffer slots in use during the run, peak: 0
+TCP, 4 streams: 9.79 Gbit/s
+rtt min/avg/max/mdev = 0.196/0.276/0.827/0.095 ms
+== snp1
+bounce buffer: 262144 slots of 2 KiB, 4352 in use before
+seq-read: 120.6 MiB/s, 120 IOPS, CPU 5%
+    bounce buffer slots in use during the run, peak: 12544
+rand-read: 0.6 MiB/s, 159 IOPS, CPU 1%
+    bounce buffer slots in use during the run, peak: 4440
+TCP, 4 streams: 9.76 Gbit/s
+rtt min/avg/max/mdev = 0.195/0.324/0.969/0.118 ms

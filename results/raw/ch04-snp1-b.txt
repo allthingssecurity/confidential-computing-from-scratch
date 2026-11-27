@@ -1,0 +1,21 @@
+MemFree:         6214128 kB
+Unaccepted:       688128 kB
+Unaccepted before:  688128 kB
+touched 6800 MiB in 5587 ms
+Unaccepted after:        0 kB
+SEV_STATUS = 0x7
+  bit  0  SEV
+  bit  1  SEV-ES
+  bit  2  SEV-SNP
+cpuid        4059 ns each
+getppid       435 ns each
+memcpy       6.05 GB/s
+chase       276.1 ns per read (0)
+cpuid        4123 ns each
+getppid       423 ns each
+memcpy       6.18 GB/s
+chase       268.0 ns per read (0)
+cpuid        4143 ns each
+getppid       434 ns each
+memcpy       5.60 GB/s
+chase       400.2 ns per read (0)

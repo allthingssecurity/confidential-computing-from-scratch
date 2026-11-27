@@ -1,0 +1,2 @@
+snp22: cryptography 50.0.2
+tdx22: cryptography 50.0.2

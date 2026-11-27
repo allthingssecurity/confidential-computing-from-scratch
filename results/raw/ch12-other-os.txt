@@ -1,0 +1,22 @@
+== snp22 (Ubuntu 22.04, 2 vCPUs)
+6.8.0-1074-gcp
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+report signed by the VCEK             ok
+measurement  f67900851e25a378f04b4d4b5f1ea4410c11deb74e97ddcc7e3363a33f6e1dbb7880d304005387bc98e9cbdceec4ea28
+$ sudo bookpy client.py http://10.128.0.4:8000
+got the secret: db-password: correct-horse-battery-staple
+
+== tdx22 (Ubuntu 22.04)
+6.8.0-1074-gcp
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+td_attributes 0000001000000000 (debug off)
+mr_td         f21e6b48743fe14c2d090078ca1197f09ae4c99438677f2c...
+rtmr0         eaa7e2fbc5e1d722f9b379c54e8ba168bfe6f897ad4680f4...
+rtmr1         760032ba61db3470a47e93c97e98e2d8721970152f83fc7d...
+rtmr2         0427d3aecb5a596d6fcf6ddd9e0d9806fb8b8442953775ac...
+rtmr3         000000000000000000000000000000000000000000000000...
+report_data   b'other os'
+== tdx1 (Ubuntu 24.04), same fields
+hello-report.sh
+q.bin
+report.bin

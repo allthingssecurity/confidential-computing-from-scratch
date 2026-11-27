@@ -1,0 +1,9 @@
+# Only the code and the real outputs are public. The book's text, figures and
+# build scripts stay private: everything else in this folder is ignored.
+/*
+!/.gitignore
+!/.github/
+!/code/
+!/results/
+__pycache__/
+*.pyc

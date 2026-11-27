@@ -1,0 +1,18 @@
+# 2026-11-27, from the Mac, with the five lab VMs running
+$ gcloud compute regions describe us-central1 --flatten=quotas --format="table(quotas.metric,quotas.limit,quotas.usage)" | grep -E "METRIC|^CPUS|N2D_CPUS|C3_CPUS|DISKS_TOTAL_GB|IN_USE_ADDRESSES"
+METRIC                                               LIMIT        USAGE
+CPUS                                                 200.0        0.0
+DISKS_TOTAL_GB                                       4096.0       40.0
+IN_USE_ADDRESSES                                     8.0          5.0
+N2D_CPUS                                             16.0         10.0
+C3_CPUS                                              24.0         4.0
+$ gcloud compute project-info describe --flatten=quotas --format="table(quotas.metric,quotas.limit,quotas.usage)" | grep -E "METRIC|CPUS_ALL"
+METRIC                                             LIMIT   USAGE
+CPUS_ALL_REGIONS                                   32.0    14.0
+$ gcloud compute instances list
+NAME    ZONE           MACHINE_TYPE    PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP     STATUS
+plain1  us-central1-a  n2d-standard-2               10.128.0.4   35.239.x.x      RUNNING
+plain2  us-central1-a  n2d-standard-2               10.128.0.7   136.64.x.x      RUNNING
+snp1    us-central1-a  n2d-standard-2               10.128.0.3   34.60.x.x       RUNNING
+snp4    us-central1-a  n2d-standard-4               10.128.0.6   34.60.x.x       RUNNING
+tdx1    us-central1-a  c3-standard-4                10.128.0.5   34.16.x.x       RUNNING

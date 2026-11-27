@@ -1,0 +1,5 @@
+WARNING: You have selected a disk size of under [200GB]. This may result in poor I/O performance. For more information, see: https://developers.google.com/compute/docs/disks#performance.
+Created [https://www.googleapis.com/compute/v1/projects/my-project/zones/us-central1-a/instances/tdx1].
+NAME  ZONE           MACHINE_TYPE   PREEMPTIBLE  INTERNAL_IP  EXTERNAL_IP    STATUS
+tdx1  us-central1-a  c3-standard-4               10.128.0.5   34.16.x.x      RUNNING
+./tdx-vm.sh tdx1  1.31s user 0.46s system 11% cpu 15.614 total

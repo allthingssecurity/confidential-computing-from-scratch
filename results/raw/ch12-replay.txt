@@ -1,0 +1,228 @@
+== tdx1
+RTMR0  EV_EFI_HANDOFF_TABLES2   .TdxTable.........¯.».ò¹¸N.bàºtVB6........
+RTMR0  EV_EFI_PLATFORM_FIRMWARE )Fv(48DB5E17-707C-472D-91CD-1613E7EF51B0)...àÿ............
+RTMR0  EV_EFI_VARIABLE_DRIVER_C aßä.Ê.Ò.ª..à..+.................S.e.c.u.r.e.B.o.o.t..
+RTMR0  EV_EFI_VARIABLE_DRIVER_C aßä.Ê.Ò.ª..à..+.........&.......P.K.¡YÀ¥ä.§J.µ«.\+ðr&...........Òú.Ò..¤G..[ªG»..0..ö0..Þ........ÕJ.è
+RTMR0  EV_EFI_VARIABLE_DRIVER_C aßä.Ê.Ò.ª..à..+.........ú.......K.E.K.¡YÀ¥ä.§J.µ«.\+ðr........ü...Òú.Ò..¤G..[ªG»..0..è0..Ð.......a.Ñ
+RTMR0  EV_EFI_VARIABLE_DRIVER_C Ë².×:=.E£¼ÚÐ.geo........õ.......d.b.¡YÀ¥ä.§J.µ«.\+ðr@.......$...Òú.Ò..¤G..[ªG»..0...0..ø.......a.ÓÄ.
+RTMR0  EV_EFI_VARIABLE_DRIVER_C Ë².×:=.E£¼ÚÐ.geo........¬E......d.b.x.&.ÄÁLP.@¬©Aù6.C(¬E......0...½.úwY.2M½`(ôç.xK.´Ùi1¿..ý.¦..ÑO.¤R
+RTMR0  EV_SEPARATOR             ..
+RTMR0  EV_PLATFORM_CONFIG_FLAGS ACPI DATA
+RTMR0  EV_PLATFORM_CONFIG_FLAGS ACPI DATA
+RTMR0  EV_PLATFORM_CONFIG_FLAGS ACPI DATA
+RTMR0  EV_EFI_VARIABLE_BOOT     aßä.Ê.Ò.ª..à..+.................B.o.o.t.O.r.d.e.r.......
+RTMR0  EV_EFI_VARIABLE_BOOT     aßä.Ê.Ò.ª..à..+.................B.o.o.t.0.0.0.2.......U.b.u.n.t.u.......ÐA..........................
+RTMR0  EV_EFI_VARIABLE_BOOT     aßä.Ê.Ò.ª..à..+.........`.......B.o.o.t.0.0.0.1.....&.U.E.F.I. .n.v.m.e._.c.a.r.d.-.p.d.......ÐA....
+RTMR0  EV_EFI_VARIABLE_BOOT     aßä.Ê.Ò.ª..à..+.........>.......B.o.o.t.0.0.0.0.....,.U.i.A.p.p.......É½¸|ëø4Oªê>ä¯e.¡....!ª,F.v.E.n
+RTMR1  EV_EFI_ACTION            Calling EFI Application from Boot Option
+RTMR1  EV_SEPARATOR             ..
+RTMR0  EV_EFI_VARIABLE_AUTHORIT Ë².×:=.E£¼ÚÐ.geo........$.......d.b.Òú.Ò..¤G..[ªG»..0...0..ø.......a.ÓÄ......0...*.H.÷......0..1.0..
+RTMR1  0x80000006               EFI PART....\...ð².:............ÿÿ......".......Þÿ.......I,..¤äM§óM¬«3;w................î¼X.........
+RTMR1  EV_EFI_BOOT_SERVICES_APP ..6½.....À..........................ÐA..............................*......(.......P.......Zö.wÔzH.)
+RTMR2  EV_IPL                   MokList.
+RTMR2  EV_IPL                   MokListX.
+RTMR0  EV_EFI_VARIABLE_AUTHORIT P«]`Fà.C«¶=Ø.Ý.#................S.b.a.t.L.e.v.e.l.sbat,1,2023012900.shim,2.grub,3.grub.debian,4.
+RTMR2  EV_IPL                   MokListTrusted.
+RTMR0  EV_EFI_VARIABLE_AUTHORIT P«]`Fà.C«¶=Ø.Ý.#........H.......M.o.k.L.i.s.t.R.T.P«]`Fà.C«¶=Ø.Ý.#0..40...........¹A$..,.g0...*.H.÷.
+RTMR1  EV_EFI_BOOT_SERVICES_APP .`×¼......(.............8.........4.\.E.F.I.\.u.b.u.n.t.u.\.g.r.u.b.x.6.4...e.f.i....ÿ..
+RTMR2  EV_IPL                   (hd0,gpt15)/EFI/ubuntu/grub.cfg.
+RTMR2  EV_IPL                   (hd0,gpt15)/EFI/ubuntu/grub.cfg.
+RTMR2  EV_IPL                   grub_cmd: search.fs_uuid 74c67a12-987a-4086-b15d-18dfe3b9818b root.
+RTMR2  EV_IPL                   grub_cmd: set prefix=(hd0,gpt16)/grub.
+RTMR2  EV_IPL                   (hd0,gpt16)/grub/x86_64-efi/command.lst.
+RTMR2  EV_IPL                   (hd0,gpt16)/grub/x86_64-efi/fs.lst.
+RTMR2  EV_IPL                   (hd0,gpt16)/grub/x86_64-efi/crypto.lst.
+RTMR2  EV_IPL                   (hd0,gpt16)/grub/x86_64-efi/terminal.lst.
+RTMR2  EV_IPL                   grub_cmd: configfile (hd0,gpt16)/grub/grub.cfg.
+RTMR2  EV_IPL                   (hd0,gpt16)/grub/grub.cfg.
+RTMR2  EV_IPL                   grub_cmd: [ -s (hd0,gpt16)/grub/grubenv ].
+RTMR2  EV_IPL                   (hd0,gpt16)/grub/grubenv.
+RTMR2  EV_IPL                   grub_cmd: set have_grubenv=true.
+RTMR2  EV_IPL                   grub_cmd: load_env.
+RTMR2  EV_IPL                   (hd0,gpt16)/grub/grubenv.
+RTMR2  EV_IPL                   grub_cmd: [  = 2 ].
+RTMR2  EV_IPL                   grub_cmd: [  = 1 ].
+RTMR2  EV_IPL                   grub_cmd: [  ].
+RTMR2  EV_IPL                   grub_cmd: set default=0.
+RTMR2  EV_IPL                   grub_cmd: [ xy = xy ].
+RTMR2  EV_IPL                   grub_cmd: menuentry_id_option=--id.
+RTMR2  EV_IPL                   grub_cmd: export menuentry_id_option.
+RTMR2  EV_IPL                   grub_cmd: [  ].
+RTMR2  EV_IPL                   grub_cmd: serial.
+RTMR2  EV_IPL                   grub_cmd: terminal_input serial.
+RTMR2  EV_IPL                   grub_cmd: terminal_output serial.
+RTMR2  EV_IPL                   grub_cmd: [  = 1 ].
+RTMR2  EV_IPL                   grub_cmd: [ xy = xy ].
+RTMR2  EV_IPL                   grub_cmd: set timeout_style=hidden.
+RTMR2  EV_IPL                   grub_cmd: set timeout=0.1.
+RTMR2  EV_IPL                   grub_cmd: [ -n true ].
+RTMR2  EV_IPL                   grub_cmd: [ -n  ].
+RTMR2  EV_IPL                   grub_cmd: unset initrdless_boot_fallback_triggered.
+RTMR2  EV_IPL                   grub_cmd: save_env initrdless_boot_fallback_triggered.
+RTMR2  EV_IPL                   grub_cmd: set menu_color_normal=white/black.
+RTMR2  EV_IPL                   grub_cmd: set menu_color_highlight=black/light-gray.
+RTMR2  EV_IPL                   grub_cmd: set partuuid=e12c5594-9ce6-485a-bf3b-55033f7f3d2b.
+RTMR2  EV_IPL                   grub_cmd: [  != 1 ].
+RTMR2  EV_IPL                   grub_cmd: [ -e (hd0,gpt16)/grub/gfxblacklist.txt ].
+RTMR2  EV_IPL                   grub_cmd: [ efi != pc ].
+RTMR2  EV_IPL                   grub_cmd: set linux_gfx_mode=keep.
+RTMR2  EV_IPL                   grub_cmd: export linux_gfx_mode.
+RTMR2  EV_IPL                   grub_cmd: menuentry Ubuntu --class ubuntu --class gnu-linux --class gnu --class os --id gnulinux-sim
+RTMR2  EV_IPL                   grub_cmd: submenu Advanced options for Ubuntu --id gnulinux-advanced-8833a32e-0608-41ce-bc18-748c067
+RTMR2  EV_IPL                   grub_cmd: [ efi = efi ].
+RTMR2  EV_IPL                   grub_cmd: insmod bli.
+RTMR2  EV_IPL                   (hd0,gpt16)/grub/x86_64-efi/bli.mod.
+RTMR2  EV_IPL                   grub_cmd: [ efi = efi ].
+RTMR2  EV_IPL                   grub_cmd: fwsetup --is-supported.
+RTMR2  EV_IPL                   grub_cmd: [ 0 = 0 ].
+RTMR2  EV_IPL                   grub_cmd: menuentry UEFI Firmware Settings --id uefi-firmware {....fwsetup...}.
+RTMR2  EV_IPL                   grub_cmd: [ -f (hd0,gpt16)/grub/custom.cfg ].
+RTMR2  EV_IPL                   grub_cmd: [ -z (hd0,gpt16)/grub -a -f (hd0,gpt16)/grub/custom.cfg ].
+RTMR2  EV_IPL                   grub_cmd: setparams Ubuntu.
+RTMR2  EV_IPL                   grub_cmd: recordfail.
+RTMR2  EV_IPL                   grub_cmd: set recordfail=1.
+RTMR2  EV_IPL                   grub_cmd: [ -n true ].
+RTMR2  EV_IPL                   grub_cmd: [ -z  ].
+RTMR2  EV_IPL                   grub_cmd: save_env recordfail.
+RTMR2  EV_IPL                   grub_cmd: load_video.
+RTMR2  EV_IPL                   grub_cmd: [ xy = xy ].
+RTMR2  EV_IPL                   grub_cmd: insmod all_video.
+RTMR2  EV_IPL                   grub_cmd: gfxmode keep.
+RTMR2  EV_IPL                   grub_cmd: set gfxpayload=keep.
+RTMR2  EV_IPL                   grub_cmd: [ keep = keep ].
+RTMR2  EV_IPL                   grub_cmd: set vt_handoff=vt.handoff=7.
+RTMR2  EV_IPL                   grub_cmd: insmod gzio.
+RTMR2  EV_IPL                   grub_cmd: [ xefi = xxen ].
+RTMR2  EV_IPL                   grub_cmd: insmod part_gpt.
+RTMR2  EV_IPL                   grub_cmd: insmod ext2.
+RTMR2  EV_IPL                   grub_cmd: search --no-floppy --fs-uuid --set=root 74c67a12-987a-4086-b15d-18dfe3b9818b.
+RTMR2  EV_IPL                   grub_cmd: [  = 1 ].
+RTMR2  EV_IPL                   grub_cmd: echo GRUB_FORCE_PARTUUID set, attempting initrdless boot..
+RTMR2  EV_IPL                   grub_cmd: linux /vmlinuz-7.0.0-1018-gcp root=PARTUUID=e12c5594-9ce6-485a-bf3b-55033f7f3d2b ro consol
+RTMR2  EV_IPL                   /vmlinuz-7.0.0-1018-gcp.
+RTMR1  EV_EFI_BOOT_SERVICES_APP àSpº.....Ù......................
+RTMR2  EV_IPL                   kernel_cmdline: /vmlinuz-7.0.0-1018-gcp root=PARTUUID=e12c5594-9ce6-485a-bf3b-55033f7f3d2b ro consol
+RTMR2  EV_IPL                   grub_cmd: initrdfail.
+RTMR2  EV_IPL                   grub_cmd: [ -n true ].
+RTMR2  EV_IPL                   grub_cmd: [ -n e12c5594-9ce6-485a-bf3b-55033f7f3d2b ].
+RTMR2  EV_IPL                   grub_cmd: [ -z  ].
+RTMR2  EV_IPL                   grub_cmd: set initrdfail=1.
+RTMR2  EV_IPL                   grub_cmd: [ -n  ].
+RTMR2  EV_IPL                   grub_cmd: save_env initrdfail.
+RTMR1  EV_EFI_ACTION            Exit Boot Services Invocation
+RTMR1  EV_EFI_ACTION            Exit Boot Services Returned with Success
+112 events replayed
+rtmr0  ceb83635854000d0b8384a40b0fcfa5883e0a9487184568a...
+rtmr1  4cb53585bf1e23c83cdf3f405ca2a6afa26982e5b333a48b...
+rtmr2  6b4d79b28dc658308cf8ffe2c1a36044ece3189a91589e5e...
+rtmr3  000000000000000000000000000000000000000000000000...
+== tdx22
+RTMR0  EV_EFI_HANDOFF_TABLES2   .TdxTable.........¯.».ò¹¸N.bàºtVB6........
+RTMR0  EV_EFI_PLATFORM_FIRMWARE )Fv(48DB5E17-707C-472D-91CD-1613E7EF51B0)...àÿ............
+RTMR0  EV_EFI_VARIABLE_DRIVER_C aßä.Ê.Ò.ª..à..+.................S.e.c.u.r.e.B.o.o.t..
+RTMR0  EV_EFI_VARIABLE_DRIVER_C aßä.Ê.Ò.ª..à..+.........&.......P.K.¡YÀ¥ä.§J.µ«.\+ðr&...........Òú.Ò..¤G..[ªG»..0..ö0..Þ........ÕJ.è
+RTMR0  EV_EFI_VARIABLE_DRIVER_C aßä.Ê.Ò.ª..à..+.........ú.......K.E.K.¡YÀ¥ä.§J.µ«.\+ðr........ü...Òú.Ò..¤G..[ªG»..0..è0..Ð.......a.Ñ
+RTMR0  EV_EFI_VARIABLE_DRIVER_C Ë².×:=.E£¼ÚÐ.geo........õ.......d.b.¡YÀ¥ä.§J.µ«.\+ðr@.......$...Òú.Ò..¤G..[ªG»..0...0..ø.......a.ÓÄ.
+RTMR0  EV_EFI_VARIABLE_DRIVER_C Ë².×:=.E£¼ÚÐ.geo................d.b.x.&.ÄÁLP.@¬©Aù6.C(........0...½.úwY.2M½`(ôç.xK.´Ùi1¿..ý.¦..ÑO.¤R
+RTMR0  EV_SEPARATOR             ..
+RTMR0  EV_PLATFORM_CONFIG_FLAGS ACPI DATA
+RTMR0  EV_PLATFORM_CONFIG_FLAGS ACPI DATA
+RTMR0  EV_PLATFORM_CONFIG_FLAGS ACPI DATA
+RTMR0  EV_EFI_VARIABLE_BOOT     aßä.Ê.Ò.ª..à..+.................B.o.o.t.O.r.d.e.r.......
+RTMR0  EV_EFI_VARIABLE_BOOT     aßä.Ê.Ò.ª..à..+.................B.o.o.t.0.0.0.2.......u.b.u.n.t.u.......ÐA..........................
+RTMR0  EV_EFI_VARIABLE_BOOT     aßä.Ê.Ò.ª..à..+.........`.......B.o.o.t.0.0.0.1.....&.U.E.F.I. .n.v.m.e._.c.a.r.d.-.p.d.......ÐA....
+RTMR0  EV_EFI_VARIABLE_BOOT     aßä.Ê.Ò.ª..à..+.........>.......B.o.o.t.0.0.0.0.....,.U.i.A.p.p.......É½¸|ëø4Oªê>ä¯e.¡....!ª,F.v.E.n
+RTMR1  EV_EFI_ACTION            Calling EFI Application from Boot Option
+RTMR1  EV_SEPARATOR             ..
+RTMR0  EV_EFI_VARIABLE_AUTHORIT Ë².×:=.E£¼ÚÐ.geo........$.......d.b.Òú.Ò..¤G..[ªG»..0...0..ø.......a.ÓÄ......0...*.H.÷......0..1.0..
+RTMR1  0x80000006               EFI PART....\.....Ë¦............ÿÿ......".......Þÿ......¹.j.mÈ¨D¤.9Y.Â7ü................É¯äu........
+RTMR1  EV_EFI_BOOT_SERVICES_APP . 7½.....À..........................ÐA..............................*......(.......P......¸çNLflûNª.
+RTMR2  EV_IPL                   MokList.
+RTMR2  EV_IPL                   MokListX.
+RTMR0  EV_EFI_VARIABLE_AUTHORIT P«]`Fà.C«¶=Ø.Ý.#................S.b.a.t.L.e.v.e.l.sbat,1,2023012900.shim,2.grub,3.grub.debian,4.
+RTMR2  EV_IPL                   MokListTrusted.
+RTMR0  EV_EFI_VARIABLE_AUTHORIT P«]`Fà.C«¶=Ø.Ý.#........H.......M.o.k.L.i.s.t.R.T.P«]`Fà.C«¶=Ø.Ý.#0..40...........¹A$..,.g0...*.H.÷.
+RTMR1  EV_EFI_BOOT_SERVICES_APP .@Ø¼.....·'.............8.........4.\.E.F.I.\.u.b.u.n.t.u.\.g.r.u.b.x.6.4...e.f.i....ÿ..
+RTMR2  EV_IPL                   (hd0,gpt15)/EFI/ubuntu/grub.cfg.
+RTMR2  EV_IPL                   grub_cmd: search.fs_uuid 9f39cd9d-59cb-4a64-a6ab-127b9613aff4 root.
+RTMR2  EV_IPL                   grub_cmd: set prefix=(hd0,gpt1)/boot/grub.
+RTMR2  EV_IPL                   (hd0,gpt1)/boot/grub/x86_64-efi/command.lst.
+RTMR2  EV_IPL                   (hd0,gpt1)/boot/grub/x86_64-efi/fs.lst.
+RTMR2  EV_IPL                   (hd0,gpt1)/boot/grub/x86_64-efi/crypto.lst.
+RTMR2  EV_IPL                   (hd0,gpt1)/boot/grub/x86_64-efi/terminal.lst.
+RTMR2  EV_IPL                   grub_cmd: configfile (hd0,gpt1)/boot/grub/grub.cfg.
+RTMR2  EV_IPL                   (hd0,gpt1)/boot/grub/grub.cfg.
+RTMR2  EV_IPL                   grub_cmd: [ -s (hd0,gpt1)/boot/grub/grubenv ].
+RTMR2  EV_IPL                   (hd0,gpt1)/boot/grub/grubenv.
+RTMR2  EV_IPL                   grub_cmd: set have_grubenv=true.
+RTMR2  EV_IPL                   grub_cmd: load_env.
+RTMR2  EV_IPL                   (hd0,gpt1)/boot/grub/grubenv.
+RTMR2  EV_IPL                   grub_cmd: [  = 2 ].
+RTMR2  EV_IPL                   grub_cmd: [  = 1 ].
+RTMR2  EV_IPL                   grub_cmd: [  ].
+RTMR2  EV_IPL                   grub_cmd: set default=0.
+RTMR2  EV_IPL                   grub_cmd: [ xy = xy ].
+RTMR2  EV_IPL                   grub_cmd: menuentry_id_option=--id.
+RTMR2  EV_IPL                   grub_cmd: export menuentry_id_option.
+RTMR2  EV_IPL                   grub_cmd: [  ].
+RTMR2  EV_IPL                   grub_cmd: serial.
+RTMR2  EV_IPL                   grub_cmd: terminal_input serial.
+RTMR2  EV_IPL                   grub_cmd: terminal_output serial.
+RTMR2  EV_IPL                   grub_cmd: [  = 1 ].
+RTMR2  EV_IPL                   grub_cmd: [ xy = xy ].
+RTMR2  EV_IPL                   grub_cmd: set timeout_style=hidden.
+RTMR2  EV_IPL                   grub_cmd: set timeout=0.1.
+RTMR2  EV_IPL                   grub_cmd: [ -n true ].
+RTMR2  EV_IPL                   grub_cmd: [ -n  ].
+RTMR2  EV_IPL                   grub_cmd: unset initrdless_boot_fallback_triggered.
+RTMR2  EV_IPL                   grub_cmd: save_env initrdless_boot_fallback_triggered.
+RTMR2  EV_IPL                   grub_cmd: set menu_color_normal=white/black.
+RTMR2  EV_IPL                   grub_cmd: set menu_color_highlight=black/light-gray.
+RTMR2  EV_IPL                   grub_cmd: set partuuid=3f6881d3-b533-4515-bd52-67e11d6fb9fc.
+RTMR2  EV_IPL                   grub_cmd: [  != 1 ].
+RTMR2  EV_IPL                   grub_cmd: [ -e (hd0,gpt1)/boot/grub/gfxblacklist.txt ].
+RTMR2  EV_IPL                   grub_cmd: [ efi != pc ].
+RTMR2  EV_IPL                   grub_cmd: set linux_gfx_mode=keep.
+RTMR2  EV_IPL                   grub_cmd: export linux_gfx_mode.
+RTMR2  EV_IPL                   grub_cmd: menuentry Ubuntu --class ubuntu --class gnu-linux --class gnu --class os --id gnulinux-sim
+RTMR2  EV_IPL                   grub_cmd: submenu Advanced options for Ubuntu --id gnulinux-advanced-9f39cd9d-59cb-4a64-a6ab-127b961
+RTMR2  EV_IPL                   grub_cmd: [ -f (hd0,gpt1)/boot/grub/custom.cfg ].
+RTMR2  EV_IPL                   grub_cmd: [ -z (hd0,gpt1)/boot/grub -a -f (hd0,gpt1)/boot/grub/custom.cfg ].
+RTMR2  EV_IPL                   grub_cmd: setparams Ubuntu.
+RTMR2  EV_IPL                   grub_cmd: recordfail.
+RTMR2  EV_IPL                   grub_cmd: set recordfail=1.
+RTMR2  EV_IPL                   grub_cmd: [ -n true ].
+RTMR2  EV_IPL                   grub_cmd: [ -z  ].
+RTMR2  EV_IPL                   grub_cmd: save_env recordfail.
+RTMR2  EV_IPL                   grub_cmd: load_video.
+RTMR2  EV_IPL                   grub_cmd: [ xy = xy ].
+RTMR2  EV_IPL                   grub_cmd: insmod all_video.
+RTMR2  EV_IPL                   grub_cmd: gfxmode keep.
+RTMR2  EV_IPL                   grub_cmd: set gfxpayload=keep.
+RTMR2  EV_IPL                   grub_cmd: [ keep = keep ].
+RTMR2  EV_IPL                   grub_cmd: set vt_handoff=vt.handoff=7.
+RTMR2  EV_IPL                   grub_cmd: insmod gzio.
+RTMR2  EV_IPL                   grub_cmd: [ xefi = xxen ].
+RTMR2  EV_IPL                   grub_cmd: insmod part_gpt.
+RTMR2  EV_IPL                   grub_cmd: insmod ext2.
+RTMR2  EV_IPL                   grub_cmd: search --no-floppy --fs-uuid --set=root 9f39cd9d-59cb-4a64-a6ab-127b9613aff4.
+RTMR2  EV_IPL                   grub_cmd: [  = 1 ].
+RTMR2  EV_IPL                   grub_cmd: echo GRUB_FORCE_PARTUUID set, attempting initrdless boot..
+RTMR2  EV_IPL                   grub_cmd: linux /boot/vmlinuz-6.8.0-1074-gcp root=PARTUUID=3f6881d3-b533-4515-bd52-67e11d6fb9fc ro c
+RTMR2  EV_IPL                   /boot/vmlinuz-6.8.0-1074-gcp.
+RTMR1  EV_EFI_BOOT_SERVICES_APP `..~.....Éé.....................
+RTMR2  EV_IPL                   kernel_cmdline: /boot/vmlinuz-6.8.0-1074-gcp root=PARTUUID=3f6881d3-b533-4515-bd52-67e11d6fb9fc ro c
+RTMR2  EV_IPL                   grub_cmd: initrdfail.
+RTMR2  EV_IPL                   grub_cmd: [ -n true ].
+RTMR2  EV_IPL                   grub_cmd: [ -n 3f6881d3-b533-4515-bd52-67e11d6fb9fc ].
+RTMR2  EV_IPL                   grub_cmd: [ -z  ].
+RTMR2  EV_IPL                   grub_cmd: set initrdfail=1.
+RTMR2  EV_IPL                   grub_cmd: [ -n  ].
+RTMR2  EV_IPL                   grub_cmd: save_env initrdfail.
+RTMR1  EV_EFI_ACTION            Exit Boot Services Invocation
+RTMR1  EV_EFI_ACTION            Exit Boot Services Returned with Success
+104 events replayed
+rtmr0  eaa7e2fbc5e1d722f9b379c54e8ba168bfe6f897ad4680f4...
+rtmr1  760032ba61db3470a47e93c97e98e2d8721970152f83fc7d...
+rtmr2  0427d3aecb5a596d6fcf6ddd9e0d9806fb8b8442953775ac...
+rtmr3  000000000000000000000000000000000000000000000000...

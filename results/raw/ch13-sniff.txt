@@ -1,0 +1,17 @@
+== on plain1 (the broker): sudo timeout 60 tcpdump -i any -U -w /tmp/broker.pcap tcp port 8000 &
+== on snp1:
+$ sudo bookpy -W ignore client.py http://10.128.0.4:8000
+got the secret: db-password: correct-horse-battery-staple
+== back on plain1:
+$ sudo tcpdump -r /tmp/broker.pcap -nn 2>/dev/null | wc -l
+26
+$ sudo grep -a -o 'POST /[a-z]*' /tmp/broker.pcap
+POST /nonce
+POST /secret
+$ sudo grep -a -o '"nonce": "[0-9a-f]\{16\}' /tmp/broker.pcap
+"nonce": "00e781864f828220
+"nonce": "00e781864f828220
+$ sudo grep -a -o '"wrapped": "[A-Za-z0-9+/]\{32\}' /tmp/broker.pcap
+"wrapped": "UuJrfmxEld3K3ju3q04v+DlRmPMxttc7
+$ sudo grep -a -c correct-horse /tmp/broker.pcap
+0

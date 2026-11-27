@@ -1,0 +1,45 @@
+== snp1
+cpuid        4091 ns each
+getppid       424 ns each
+memcpy       5.82 GB/s
+chase       507.9 ns per read (4 KiB pages, 0)
+cpuid        4139 ns each
+getppid       437 ns each
+memcpy       5.69 GB/s
+chase       388.2 ns per read (2 MiB pages, 0)
+== plain1
+cpuid         865 ns each
+getppid       381 ns each
+memcpy       8.44 GB/s
+chase       135.1 ns per read (4 KiB pages, 0)
+cpuid         867 ns each
+getppid       381 ns each
+memcpy       8.69 GB/s
+chase       109.8 ns per read (2 MiB pages, 0)
+== snp1, again a minute later (apt-check was running)
+cpuid        5189 ns each
+getppid       567 ns each
+memcpy       5.16 GB/s
+chase       525.0 ns per read (4 KiB pages, 0)
+cpuid        4085 ns each
+getppid       428 ns each
+memcpy       5.79 GB/s
+chase       423.4 ns per read (2 MiB pages, 0)
+== snp1, again, apt finished (up 1:11, load 0.61)
+cpuid        4109 ns each
+getppid       425 ns each
+memcpy       5.76 GB/s
+chase       488.8 ns per read (4 KiB pages, 0)
+cpuid        4104 ns each
+getppid       424 ns each
+memcpy       5.79 GB/s
+chase       393.6 ns per read (2 MiB pages, 0)
+== snp1, 06:24 UTC, idle (load average 0.00, 0.01, 0.03)
+cpuid        4096 ns each
+getppid       424 ns each
+memcpy       5.90 GB/s
+chase       433.9 ns per read (4 KiB pages, 0)
+cpuid        5124 ns each
+getppid       434 ns each
+memcpy       5.86 GB/s
+chase       252.7 ns per read (2 MiB pages, 0)

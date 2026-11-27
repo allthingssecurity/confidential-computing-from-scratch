@@ -1,0 +1,16 @@
+$ cd code/ch09-verify          # on the laptop; no VM needed
+$ python3 - ../../results/data/snp1-hello.bin <<'END'
+import sys, snpreport
+r = snpreport.parse(open(sys.argv[1], "rb").read())
+for k in ("current_tcb", "reported_tcb", "committed_tcb", "launch_tcb"):
+    print(f"{k:14}", r[k])
+mins = {"bootloader": 4, "tee": 0, "snp": 32, "microcode": 225}
+for part, least in mins.items():      # the broker's loop, snp raised to 32
+    if r["reported_tcb"][part] < least:
+        print("refused: firmware too old:", part)
+END
+current_tcb    {'bootloader': 4, 'tee': 0, 'snp': 31, 'microcode': 225}
+reported_tcb   {'bootloader': 4, 'tee': 0, 'snp': 31, 'microcode': 225}
+committed_tcb  {'bootloader': 4, 'tee': 0, 'snp': 31, 'microcode': 225}
+launch_tcb     {'bootloader': 4, 'tee': 0, 'snp': 31, 'microcode': 225}
+refused: firmware too old: snp

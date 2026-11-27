@@ -1,0 +1,53 @@
+== on snp1, after ch13-luks.txt (secret.img locked)
+$ file plain.img secret.img
+plain.img:  Linux rev 1.0 ext4 filesystem data, UUID=9d21de59-6dce-4e0f-b6d8-0c2db55adf41 (extents) (64bit) (large files) (huge files)
+secret.img: LUKS encrypted file, ver 2, header size 16384, ID 3, algo sha256, salt 0x160b3c5555dfeeca..., UUID: 11b73beb-f107-43ab-a243-0054ef727723, crc 0xb3c26dc5573f4c16..., at 0x1000 {"keyslots":{"0":{"type":"luks2","key_size":64,"af":{"type":"luks1","stripes":4000,"hash":"sha256"},"area":{"type":"raw","offse
+$ grep -a -b -o 'patient 4711: diagnosis' plain.img
+16953344:patient 4711: diagnosis
+$ xxd -l 32 secret.img
+00000000: 4c55 4b53 babe 0002 0000 0000 0000 4000  LUKS..........@.
+00000010: 0000 0000 0000 0003 0000 0000 0000 0000  ................
+$ sudo cryptsetup luksDump secret.img
+LUKS header information
+Version:       	2
+Epoch:         	3
+Metadata area: 	16384 [bytes]
+Keyslots area: 	16744448 [bytes]
+UUID:          	11b73beb-f107-43ab-a243-0054ef727723
+Label:         	(no label)
+Subsystem:     	(no subsystem)
+Flags:       	(no flags)
+
+Data segments:
+  0: crypt
+	offset: 16777216 [bytes]
+	length: (whole device)
+	cipher: aes-xts-plain64
+	sector: 4096 [bytes]
+
+Keyslots:
+  0: luks2
+	Key:        512 bits
+	Priority:   normal
+	Cipher:     aes-xts-plain64
+	Cipher key: 512 bits
+	PBKDF:      argon2id
+	Time cost:  4
+	Memory:     615190
+	Threads:    2
+	Salt:       95 4f 31 4d 82 97 68 06 a1 48 6e a6 56 d2 0f b4 
+	            6c de c2 f9 3b 1d 11 f9 2f 49 64 f7 45 49 f0 79 
+	AF stripes: 4000
+	AF hash:    sha256
+	Area offset:32768 [bytes]
+	Area length:258048 [bytes]
+	Digest ID:  0
+Tokens:
+Digests:
+  0: pbkdf2
+	Hash:       sha256
+	Iterations: 212434
+	Salt:       87 95 97 8d a6 a6 ab fd 65 d9 6f 62 fd d9 9b 1f 
+	            aa a5 ce 97 ea 82 b6 74 74 a2 2f 57 b2 6b 78 80 
+	Digest:     b7 ff 85 a3 1c 73 59 3a fd e2 a3 99 e6 3d ed f7 
+	            e0 e2 78 5f 25 8a dd 03 00 06 76 e2 aa 61 d9 00 

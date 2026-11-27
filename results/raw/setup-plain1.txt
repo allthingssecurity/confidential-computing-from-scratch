@@ -1,0 +1,1 @@
+plain1: cryptography 50.0.2

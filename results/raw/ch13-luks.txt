@@ -1,0 +1,19 @@
+$ sudo ./unlock.sh http://10.128.0.4:8001
+got the secret: 64 bytes, saved to /dev/shm/disk.key
+mounted /mnt/secret
+$ echo "patient 4711: diagnosis" | sudo tee /mnt/secret/notes.txt
+patient 4711: diagnosis
+$ sudo ./lock.sh
+closed
+$ ./host-view.sh secret.img "patient 4711"
+secret.img: "patient 4711" not found
+$ ./host-view.sh plain.img "patient 4711"   # the same file, no LUKS
+plain.img: found "patient 4711"
+$ sudo ./unlock.sh http://10.128.0.4:8001   # a later boot
+got the secret: 64 bytes, saved to /dev/shm/disk.key
+mounted /mnt/secret
+$ sudo cat /mnt/secret/notes.txt
+patient 4711: diagnosis
+$ ls /dev/shm/
+$ sudo ./unlock.sh http://10.128.0.4:8001      # on plain1
+this VM can't make attestation reports: No such device or address

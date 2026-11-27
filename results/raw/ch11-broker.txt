@@ -1,0 +1,28 @@
+$ sudo bookpy client.py http://10.128.0.4:8000          # on snp1, 2 vCPUs
+got the secret: db-password: correct-horse-battery-staple
+
+
+$ sudo bookpy client.py http://10.128.0.4:8000          # on snp4, 4 vCPUs
+broker said 403: measurement not on the allow list
+
+$ sudo bookpy client.py http://10.128.0.4:8000          # on plain1, no SEV
+this VM can't make attestation reports: No such device or address
+
+$ sudo bookpy attacks.py http://10.128.0.4:8000         # on snp1
+1. genuine request                 200  secret released
+2. replay the same request         403  unknown, used or expired nonce
+3. swap in an attacker's key       403  report_data does not match this nonce and key
+4. edit the measurement            403  not signed by a genuine AMD chip (InvalidSignature())
+5. invent a nonce                  403  unknown, used or expired nonce
+
+--- broker.log
+broker listening on port 8000
+/home/user/ch11-secret/broker.py:33: CryptographyDeprecationWarning: Parsed a serial number which wasn't positive (i.e., it was negative or zero), which is disallowed by RFC 5280. Loading this certificate will cause an exception in a future release of cryptography.
+  load = lambda k: x509.load_der_x509_certificate(base64.b64decode(certs[k]))
+released the secret to 10.128.0.3
+refused: measurement not on the allow list
+released the secret to 10.128.0.3
+refused: unknown, used or expired nonce
+refused: report_data does not match this nonce and key
+refused: not signed by a genuine AMD chip (InvalidSignature())
+refused: unknown, used or expired nonce

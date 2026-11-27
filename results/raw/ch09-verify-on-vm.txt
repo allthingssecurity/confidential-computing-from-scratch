@@ -1,0 +1,79 @@
+$ bookpy verify.py snp1-hello.bin
+ARK  AMD's root key, signed by itself ok
+ASK  signed by the ARK                ok
+VCEK signed by the ASK                ok
+VCEK made for this chip and versions  ok
+report signed by the VCEK             ok
+
+measurement  f67900851e25a378f04b4d4b5f1ea4410c11deb74e97ddcc7e3363a33f6e1dbb7880d304005387bc98e9cbdceec4ea28
+report_data  b'hello from the book'
+policy       0x30000 SMT allowed, reserved, always 1
+vmpl         0
+tcb          {'bootloader': 4, 'tee': 0, 'snp': 31, 'microcode': 225}
+chip_id      5e506bb428351b9e19368f1edeee026d...
+exit=0
+
+$ bookpy verify.py report1.bin
+ARK  AMD's root key, signed by itself ok
+ASK  signed by the ARK                ok
+VCEK signed by the ASK                ok
+VCEK made for this chip and versions  ok
+report signed by the VCEK             ok
+
+measurement  f67900851e25a378f04b4d4b5f1ea4410c11deb74e97ddcc7e3363a33f6e1dbb7880d304005387bc98e9cbdceec4ea28
+report_data  b'hello from the handbook, nonce 7f3a91'
+policy       0x30000 SMT allowed, reserved, always 1
+vmpl         0
+tcb          {'bootloader': 4, 'tee': 0, 'snp': 31, 'microcode': 225}
+chip_id      44873cbc4df93585551e467aae0a312c...
+exit=0
+
+$ bookpy verify.py report2.bin
+ARK  AMD's root key, signed by itself ok
+ASK  signed by the ARK                ok
+VCEK signed by the ASK                ok
+VCEK made for this chip and versions  ok
+report signed by the VCEK             ok
+
+measurement  f67900851e25a378f04b4d4b5f1ea4410c11deb74e97ddcc7e3363a33f6e1dbb7880d304005387bc98e9cbdceec4ea28
+report_data  b'a different number, 2c88e0'
+policy       0x30000 SMT allowed, reserved, always 1
+vmpl         0
+tcb          {'bootloader': 4, 'tee': 0, 'snp': 31, 'microcode': 225}
+chip_id      44873cbc4df93585551e467aae0a312c...
+exit=0
+
+$ bookpy verify.py snp4-hello.bin
+ARK  AMD's root key, signed by itself ok
+ASK  signed by the ARK                ok
+VCEK signed by the ASK                ok
+VCEK made for this chip and versions  ok
+report signed by the VCEK             ok
+
+measurement  2279d213af547f03377a189d6e0c949eef1c2d1796eb276f2f75d3cbd97979a97d3884e01d9596b1c9303528c0de9f3b
+report_data  b'four vCPUs'
+policy       0x30000 SMT allowed, reserved, always 1
+vmpl         0
+tcb          {'bootloader': 4, 'tee': 0, 'snp': 31, 'microcode': 225}
+chip_id      44873cbc4df93585551e467aae0a312c...
+exit=0
+
+$ bookpy verify.py forged.bin
+ARK  AMD's root key, signed by itself ok
+ASK  signed by the ARK                ok
+VCEK signed by the ASK                ok
+VCEK made for this chip and versions  ok
+REJECTED: InvalidSignature 
+exit=1
+
+milan-cert-chain.pem
+vcek-44873cbc4df93585-31-225.der
+vcek-5e506bb428351b9e-31-225.der
+$ bookpy verify.py r.bin host-certs
+ARK  AMD's root key, signed by itself ok
+ASK  signed by the ARK                ok
+VCEK signed by the ASK                ok
+VCEK made for this chip and versions  ok
+report signed by the VCEK             ok
+
+REJECTED: ValueError VCEK was made for a different chip

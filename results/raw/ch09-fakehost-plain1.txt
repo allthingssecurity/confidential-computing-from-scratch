@@ -1,0 +1,13 @@
+$ bookpy fakehost.py snp1-hello.bin fake
+without the pin, every signature checks out
+$ bookpy verify.py fake/report.bin fake
+REJECTED: ValueError this is not AMD's Milan root key
+exit=1
+$ bookpy verify.py report1.bin snp1-host/host-certs
+/home/user/ch09-verify/verify.py:53: CryptographyDeprecationWarning: Parsed a serial number which wasn't positive (i.e., it was negative or zero), which is disallowed by RFC 5280. Loading this certificate will cause an exception in a future release of cryptography.
+  load = lambda n: x509.load_der_x509_certificate(
+ARK  AMD's root key, signed by itself ok
+ASK  signed by the ARK                ok
+VCEK signed by the ASK                ok
+REJECTED: ValueError VCEK was made for a different chip
+exit=1

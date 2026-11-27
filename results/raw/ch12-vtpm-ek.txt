@@ -1,0 +1,5 @@
+== on the Mac: the vTPM endorsement-key certificate of snp1
+$ gcloud compute instances get-shielded-identity snp1 --format=json > snp1-shielded-identity.json
+$ jq -r .encryptionKey.ekCert snp1-shielded-identity.json | openssl x509 -noout -issuer -subject
+issuer=C=US, ST=California, L=Mountain View, O=Google LLC, OU=Google Cloud, CN=EK/AK CA Intermediate
+subject=L=us-central1-a, O=Google Compute Engine, OU=my-project, CN=1234567890123456789

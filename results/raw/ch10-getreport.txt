@@ -1,0 +1,35 @@
+getreport.c: In function ‘main’:
+getreport.c:18:5: warning: ‘__builtin_strncpy’ specified bound 64 equals destination size [-Wstringop-truncation]
+   18 |     strncpy((char *)req.user_data, argv[1], sizeof req.user_data);
+      |     ^
+status 0, report 1184 bytes
+-rw-r--r-- 1 root root 1184 Nov 27 05:13 r.bin
+--- auxblob (certificates from the host)
+/dev/sev-guest: Permission denied
+1184
+-rw-rw-r-- 1 user user 10095 Nov 27 05:13 aux.bin
+00000000: 63da 758d e664 4564 adc5 f4b9 3be8 accd  c.u..dEd....;...
+00000010: 7800 0000 4705 0000 4ab7 b379 bbac 4fe4  x...G...J..y..O.
+00000020: a02f 05ae f327 c782 bf05 0000 8d06 0000  ./...'..........
+00000030: c0b4 06a4 a803 4952 9743 3fb6 014c d0ae  ......IR.C?..L..
+00000040: 4c0c 0000 6706 0000 9f41 16cd c503 4f5a  L...g....A....OZ
+00000050: 8f6f fb68 882f 4ce2 b312 0000 bc14 0000  .o.h./L.........
+00000060: 0000 0000 0000 0000 0000 0000 0000 0000  ................
+00000070: 0000 0000 0000 0000 3082 0543 3082 02f7  ........0..C0...
+auxblob
+generation
+inblob
+outblob
+privlevel
+privlevel_floor
+provider
+0
+status 0, report 1184 bytes
+63da758d-e664-4564-adc5-f4b93be8accd   1351 bytes  -> vcek.der
+4ab7b379-bbac-4fe4-a02f-05aef327c782   1677 bytes  -> ask.der
+c0b406a4-a803-4952-9743-3fb6014cd0ae   1639 bytes  -> ark.der
+9f4116cd-c503-4f5a-8f6f-fb68882f4ce2   5308 bytes  -> google-endorsement.binarypb
+69d063b45344d26a2e94e1f4210de49ef555308287d4c174445c95639a540bcd  host-certs/ark.der
+67d303bd3905fd38db8b20e0793699870e7fa612eaad5dec358293fd8c0bac1b  host-certs/ask.der
+32861e0af774d1787859f9739f012f93fdc5834892bb939bcba00826efdbcb04  host-certs/google-endorsement.binarypb
+ac640a8640c24e6ffea11d14e6b5d0e5e01b3c94c9824f328888663b3f048325  host-certs/vcek.der

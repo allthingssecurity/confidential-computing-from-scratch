@@ -1,0 +1,28 @@
+== snp1
+cpuid        4110 ns each
+getppid       421 ns each
+memcpy       5.82 GB/s
+chase       266.1 ns per read (4 KiB pages, 0)
+cpuid        4067 ns each
+getppid       435 ns each
+memcpy       5.54 GB/s
+chase       200.9 ns per read (2 MiB pages, 0)
+bounce buffer slots in use: 4352, peak 
+seq-read: read 120 MiB/s, 120 IOPS
+rand-read: read 0 MiB/s, 159 IOPS
+bounce buffer peak after fio:  slots of 262144
+Startup finished in 7.197s (kernel) + 44.564s (userspace) = 51.761s 
+== plain1
+cpuid         881 ns each
+getppid       382 ns each
+memcpy       8.47 GB/s
+chase       134.8 ns per read (4 KiB pages, 0)
+cpuid         875 ns each
+getppid       381 ns each
+memcpy       8.39 GB/s
+chase       111.1 ns per read (2 MiB pages, 0)
+bounce buffer slots in use: 0, peak 
+seq-read: read 120 MiB/s, 120 IOPS
+rand-read: read 0 MiB/s, 158 IOPS
+bounce buffer peak after fio:  slots of 32768
+Startup finished in 1.068s (kernel) + 24.382s (userspace) = 25.451s 

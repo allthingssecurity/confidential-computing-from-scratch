@@ -1,0 +1,24 @@
+$ sudo ./unlock.sh http://10.128.0.4:8001
+can't reach the broker: [Errno 111] Connection refused
+$ echo "patient 4711: diagnosis" | sudo tee /mnt/secret/notes.txt
+patient 4711: diagnosis
+tee: /mnt/secret/notes.txt: No such file or directory
+$ sudo ./lock.sh
+umount: /mnt/secret: no mount point specified.
+Device secretdisk is not active.
+closed
+$ ./host-view.sh secret.img "patient 4711"
+secret.img: "patient 4711" not found
+grep: secret.img: No such file or directory
+$ ./host-view.sh plain.img "patient 4711"   # the same file, no LUKS
+plain.img: found "patient 4711"
+$ sudo ./unlock.sh http://10.128.0.4:8001   # a later boot
+can't reach the broker: [Errno 111] Connection refused
+cat: /mnt/secret/notes.txt: No such file or directory
+umount: /mnt/secret: no mount point specified.
+Device secretdisk is not active.
+closed
+$ ls -l /dev/shm/disk.key
+ls: cannot access '/dev/shm/disk.key': No such file or directory
+$ sudo ./unlock.sh http://10.128.0.4:8001
+can't reach the broker: [Errno 111] Connection refused

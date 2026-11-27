@@ -1,0 +1,13 @@
+SEV_STATUS = 0x0
+cpuid         871 ns each
+getppid       381 ns each
+memcpy       8.31 GB/s
+chase       136.3 ns per read (0)
+cpuid         875 ns each
+getppid       381 ns each
+memcpy       8.27 GB/s
+chase       134.4 ns per read (0)
+cpuid         874 ns each
+getppid       383 ns each
+memcpy       8.53 GB/s
+chase       136.9 ns per read (0)

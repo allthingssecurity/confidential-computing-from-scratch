@@ -1,0 +1,36 @@
+sig len 512
+1 2 12
+2 0 1001116247
+4 2 1567
+5 2 48
+6 2 2183
+7 2 905
+8 2 54
+<Name(2.5.4.5=35,CN=GCE-uefi-signer,OU=Engineering,O=Google,L=Kirkland,ST=WA,C=USA)> <Name(2.5.4.5=1,CN=GCE-cc-tcb-root,OU=Engineering,O=Google,L=Kirkland,ST=WA,C=USA)> RSAPublicKey sha256 <ObjectIdentifier(oid=1.2.840.113549.1.1.10, name=rsassaPss)>
+root key 4096
+pkcs1 fail 
+OK sha256 EMSA-PSS <cryptography.hazmat.primitives.asymmetric.padding._DigestLength object at 0x1077234d0>
+OK sha256 EMSA-PSS <cryptography.hazmat.primitives.asymmetric.padding._MaxLength object at 0x1077230e0>
+snp 1 2
+vmsas 48 a053cefb483e8eb4d155a970c5df7cb4
+vmsas 64 34a5319bce06b5b88d4ce5ae8de0603e
+vmsas 96 9668c0717232c90171e1c8d85d5cf51f
+vmsas 240 9cda1720276296760ab6c690896f29b2
+vmsas 1 b2c1d130c7da6106c96001f8ffddafef
+vmsas 8 220f6fa4762fa8e267b73a29bdece0db
+vmsas 112 fc3c1fd9f8a7afcb582ea503fb86b8f5
+vmsas 224 bb29ee46fccb47a39934112927c40d40
+vmsas 32 adfbe5d1ad36f2c6976e22b7aea2e401
+vmsas 128 dfa465b1b3adaf0e9991a960b39be627
+vmsas 2 f67900851e25a378f04b4d4b5f1ea441
+vmsas 4 2279d213af547f03377a189d6e0c949e
+vmsas 16 020755ea9321b7e610de08b2ef62e61d
+vmsas 24 d9347cf8ae01a3da41f38420f536643c
+vmsas 80 3eaf1865a2f43d787b85f7c6c2b1e939
+snp 3 f73a6949e8f3473b9553e40e056fa3a2
+snp 4 3024be68deb140a4a0e3e3afcc101097
+snp 5 458752
+snp 7 4586bacaaf1effc531b4c1dfc5e7945f4c216a91e897b1a029faa22e3bd0d880d6b302aaa6716ffc59980636a54371d8
+digest 3cf4e1feb18c4e7eca34e7e7c2fc15579cdb1c79cc3923214b6cbc3dc3c362b86d465386f33204794ed01aba3b34b3b3
+ts [(1, 0, 1792188899), (2, 0, 614327897)]
+cl [1001116247] commit None

@@ -1,0 +1,42 @@
+== snp1 (2 vCPU)
+CPU vendor:        AuthenticAMD
+SME  (host memory encryption):  0
+SEV  (encrypted VM):            1
+SEV-ES (encrypted registers):   0
+SEV-SNP (integrity):            0
+encryption bit (C-bit):         51
+address bits lost to it:        0
+key slots for encrypted VMs:    0
+Unaccepted before:  688128 kB
+touched 512 MiB in 0 ms
+Unaccepted after:   688128 kB
+cpuid        4084 ns each
+getppid       435 ns each
+memcpy       6.35 GB/s
+chase       260.4 ns per read (0)
+== plain1 (2 vCPU)
+CPU vendor:        AuthenticAMD
+SME  (host memory encryption):  0
+SEV  (encrypted VM):            0
+SEV-ES (encrypted registers):   0
+SEV-SNP (integrity):            0
+encryption bit (C-bit):         0
+address bits lost to it:        0
+key slots for encrypted VMs:    0
+Unaccepted before:       0 kB
+touched 512 MiB in 0 ms
+Unaccepted after:        0 kB
+cpuid         869 ns each
+getppid       386 ns each
+memcpy       8.14 GB/s
+chase       136.6 ns per read (0)
+== tdx1 (4 vCPU)
+CPU vendor:        GenuineIntel
+leaf 0x21 says:    "IntelTDX    "
+Unaccepted before:       0 kB
+touched 512 MiB in 0 ms
+Unaccepted after:        0 kB
+cpuid        1075 ns each
+getppid       111 ns each
+memcpy       6.56 GB/s
+chase       159.8 ns per read (0)

@@ -1,0 +1,61 @@
+== on snp1 (rerun 2026-11-27, code/ch10-request as in the repo)
+$ gcc -O2 -Wall -o getreport getreport.c
+$ ./getreport "made by getreport.c" r.bin
+/dev/sev-guest: Permission denied
+$ sudo ./getreport "made by getreport.c" r.bin
+status 0, report 1184 bytes
+$ ls -l r.bin
+-rw-r--r-- 1 root root 1184 Nov 27 06:06 r.bin
+$ sudo mkdir /sys/kernel/config/tsm/report/r1
+$ ls /sys/kernel/config/tsm/report/r1
+auxblob
+generation
+inblob
+outblob
+privlevel
+privlevel_floor
+provider
+$ cat /sys/kernel/config/tsm/report/r1/provider /sys/kernel/config/tsm/report/r1/privlevel_floor
+sev_guest
+0
+$ printf '%-64s' 'made through configfs' | sudo tee /sys/kernel/config/tsm/report/r1/inblob >/dev/null
+$ sudo cat /sys/kernel/config/tsm/report/r1/outblob | wc -c
+1184
+$ sudo cat /sys/kernel/config/tsm/report/r1/auxblob > aux.bin
+$ ls -l aux.bin
+-rw-rw-r-- 1 user user 10095 Nov 27 06:06 aux.bin
+$ xxd aux.bin | head -8
+00000000: 63da 758d e664 4564 adc5 f4b9 3be8 accd  c.u..dEd....;...
+00000010: 7800 0000 4705 0000 4ab7 b379 bbac 4fe4  x...G...J..y..O.
+00000020: a02f 05ae f327 c782 bf05 0000 8d06 0000  ./...'..........
+00000030: c0b4 06a4 a803 4952 9743 3fb6 014c d0ae  ......IR.C?..L..
+00000040: 4c0c 0000 6706 0000 9f41 16cd c503 4f5a  L...g....A....OZ
+00000050: 8f6f fb68 882f 4ce2 b312 0000 bc14 0000  .o.h./L.........
+00000060: 0000 0000 0000 0000 0000 0000 0000 0000  ................
+00000070: 0000 0000 0000 0000 3082 0543 3082 02f7  ........0..C0...
+$ echo 1 | sudo tee /sys/kernel/config/tsm/report/r1/privlevel
+1
+$ sudo cat /sys/kernel/config/tsm/report/r1/outblob | xxd -s 0x30 -l 4
+00000030: 0100 0000                                ....
+$ sudo rmdir /sys/kernel/config/tsm/report/r1
+$ bookpy certtable.py aux.bin host-certs
+63da758d-e664-4564-adc5-f4b93be8accd   1351 bytes  -> vcek.der
+4ab7b379-bbac-4fe4-a02f-05aef327c782   1677 bytes  -> ask.der
+c0b406a4-a803-4952-9743-3fb6014cd0ae   1639 bytes  -> ark.der
+9f4116cd-c503-4f5a-8f6f-fb68882f4ce2   5308 bytes  -> google-endorsement.binarypb
+$ openssl x509 -inform der -in host-certs/vcek.der -noout -serial -startdate -subject
+serial=00
+notBefore=Nov  1 13:57:08 2026 GMT
+subject=OU = Engineering, C = US, L = Santa Clara, ST = CA, O = Advanced Micro Devices, CN = SEV-VCEK
+$ openssl x509 -inform der -in host-certs/vcek.der -noout -pubkey | sha256sum
+14cc4bf4c168112e15174931e27620b9892f0013573ace0ac617b0bb408415e0  -
+
+== on the Mac: AMD's key-server VCEK for the same chip (cached by ch09 verify.py)
+$ openssl x509 -inform der -in vcek-5e506bb428351b9e-31-225.der -noout -serial -startdate
+serial=29FFA569AA3F41AFE4682B7627802A202AB52B8F
+notBefore=Nov 26 06:15:39 2026 GMT
+$ openssl x509 -inform der -in vcek-5e506bb428351b9e-31-225.der -noout -pubkey | sha256sum
+14cc4bf4c168112e15174931e27620b9892f0013573ace0ac617b0bb408415e0  -
+$ wc -c vcek-5e506bb428351b9e-31-225.der host-certs/vcek.der
+    1370 vcek-5e506bb428351b9e-31-225.der
+    1351 host-certs/vcek.der

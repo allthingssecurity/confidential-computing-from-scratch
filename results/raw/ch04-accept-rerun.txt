@@ -1,0 +1,30 @@
+# accept.c (md5 c41d9d46...) rerun 2026-11-27 ~06:10 UTC, after the first run
+# (results/raw/ch04-snp1-b.txt) had already accepted all of snp1's memory.
+== snp1 (SEV-SNP, n2d-standard-2), memory already accepted
+$ grep -E "MemFree|Unaccepted" /proc/meminfo
+MemFree:         6341536 kB
+Unaccepted:            0 kB
+$ ./accept 6800
+Unaccepted before:       0 kB
+touched 6800 MiB in 4984 ms
+Unaccepted after:        0 kB
+$ ./accept 6800
+Unaccepted before:       0 kB
+touched 6800 MiB in 4576 ms
+Unaccepted after:        0 kB
+$ ./accept 512
+Unaccepted before:       0 kB
+touched 512 MiB in 350 ms
+Unaccepted after:        0 kB
+== plain1 (no CC, n2d-standard-2)
+$ grep -E "MemFree|Unaccepted" /proc/meminfo
+MemFree:         6526116 kB
+Unaccepted:            0 kB
+$ ./accept 6800
+Unaccepted before:       0 kB
+touched 6800 MiB in 3597 ms
+Unaccepted after:        0 kB
+$ ./accept 6800
+Unaccepted before:       0 kB
+touched 6800 MiB in 3409 ms
+Unaccepted after:        0 kB
