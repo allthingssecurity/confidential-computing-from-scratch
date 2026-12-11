@@ -24,6 +24,19 @@ Every program here ran on real Google Cloud confidential VMs, and `results/raw/`
 | `results/raw/` | all | the real outputs quoted in the book |
 | `results/data/` | all | saved reports, quotes and certificates |
 
+## Before you start
+
+- **Your laptop (macOS or Linux):** a terminal, git, and Google's `gcloud` CLI (`brew install --cask gcloud-cli` on
+  macOS, Google's apt repository on Ubuntu/Debian, or Cloud Shell). Python 3, jq and openssl for the few examples
+  that read saved reports on the laptop. No Rust and no compiler.
+- **Google Cloud:** an account with billing, a project of your own, the Compute Engine API switched on, and quota
+  for N2D and C3 vCPUs. Confidential VMs are not in the free tier (the whole lab is about $0.67 an hour), so set a
+  budget alert and delete VMs when you stop.
+- **The VMs:** build tools, iperf3, fio, cryptsetup, tpm2-tools and a Python venv with `cryptography` 50.0.2, all
+  installed by `code/lab/setup-vm.sh`.
+
+The book's "Before you start" section covers each step, and chapter 3 builds the lab.
+
 ## Running the lab
 
 You need a Google Cloud account with billing and `gcloud` (Cloud Shell works). Chapter 3 walks through it; in short:
